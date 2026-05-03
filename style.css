@@ -1,0 +1,101 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+h3{
+    font-size: 48px;
+    color: #800080;
+    text-align: center;
+}
+.players{
+    display: flex;
+     border: 2px solid #800080;
+     font-size: 24px;
+     justify-content: center;
+     border-radius: 15px;
+     padding: 10px;
+     margin-top: 50px;
+}
+.players div{
+    padding: 15px 25px;
+    border-radius: 15px;
+}
+.players div.active{
+    background-color: #800080;
+    color: white;
+}
+.cell-box{
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    margin-top: 50px;
+}
+.cell{
+    height: 100px;
+    width: 100px;
+    border: 3px solid #800080 ;
+    font-size: 100px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.cell.X {
+    color: rgb(0, 183, 255);
+}
+.cell.O {
+    color: red;
+}
+.cell:nth-child(1),.cell:nth-child(2),.cell:nth-child(3){
+    border-top: none;
+}
+.cell:nth-child(7),.cell:nth-child(8),.cell:nth-child(9){
+    border-bottom: none;
+}
+.cell:nth-child(1),.cell:nth-child(4),.cell:nth-child(7){
+    border-left: none;
+}
+
+.cell:nth-child(3),.cell:nth-child(6),.cell:nth-child(9){
+    border-right: none;
+}
+.result{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 99;
+    background: rgba(0,0,0,0.5);
+     color: white;
+}
+.result h1{
+  background: rgba(200,162,200,0.7);
+    padding: 15px 25px;
+    font-size: 50px;
+}
+.result button{
+    background-color: #800080;
+     padding: 15px 25px;
+     color: white;
+     font-size: 32px;
+     border-radius: 10px;
+     cursor: pointer;
+}
+.inactive{
+    display: none;
+}
+.disabled{
+    pointer-events: none;
+}
